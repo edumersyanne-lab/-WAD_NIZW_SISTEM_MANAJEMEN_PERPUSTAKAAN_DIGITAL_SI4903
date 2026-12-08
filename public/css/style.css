@@ -133,3 +133,98 @@ label {
         padding: 8px;
     }
 }
+
+/* ===== Bagian Katalog & Buku (Shelly) ===== */
+.navbar {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 12px 25px;
+    background-color: #b70000;
+    color: white;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 16px;
+}
+
+.navbar-user {
+    margin-left: 16px;
+    font-size: 14px;
+}
+
+.navbar .btn-nav {
+    background-color: white;
+    color: #b70000;
+    margin-left: 12px;
+    padding: 5px 10px;
+}
+
+.search-form {
+    margin: 15px 0;
+}
+
+.search-form input {
+    max-width: 320px;
+    display: inline-block;
+    width: auto;
+    min-width: 200px;
+}
+
+.alert {
+    padding: 10px 14px;
+    border-radius: 4px;
+    margin: 12px 0;
+}
+
+.alert-success {
+    background-color: #e6f4ea;
+    color: #1e6b34;
+    border: 1px solid #b7dfc2;
+}
+
+.alert-error {
+    background-color: #fdeaea;
+    color: #b70000;
+    border: 1px solid #f2bcbc;
+}
+
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+.badge-ok {
+    background-color: #e6f4ea;
+    color: #1e6b34;
+}
+
+.badge-out {
+    background-color: #fff3e0;
+    color: #a45a00;
+}
+
+.detail-buku {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+.detail-buku h2 {
+    color: #b70000;
+    margin-top: 0;
+}
+
+table form button {
+    padding: 4px 8px;
+}
