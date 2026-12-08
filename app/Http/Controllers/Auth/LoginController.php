@@ -26,7 +26,8 @@ class LoginController extends Controller
         if (Auth::attempt($credentials, $request->boolean('remember'))) {
             $request->session()->regenerate();
 
-            return redirect()->intended(route('anggota.index'));
+            // Semua role masuk ke dashboard
+            return redirect()->intended(route('dashboard'));
         }
 
         return back()

@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 </head>
 <body>
-
+@include('partials.navbar')
 <div class="content">
     <h1>Tambah Anggota</h1>
 

@@ -9,18 +9,16 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        User::create([
-            'name' => 'Admin',
-            'email' => 'admin@library.test',
-            'password' => 'password123',
-            'role' => 'admin',
-        ]);
+        $akun = [
+            ['Admin', 'admin@library.test', 'admin'],
+            ['Pengunjung', 'pengunjung@library.test', 'pengunjung'],
+        ];
 
-        User::create([
-            'name' => 'Petugas',
-            'email' => 'petugas@library.test',
-            'password' => 'password123',
-            'role' => 'petugas',
-        ]);
+        foreach ($akun as [$name, $email, $role]) {
+            User::updateOrCreate(
+                ['email' => $email],
+                ['name' => $name, 'password' => 'password123', 'role' => $role]
+            );
+        }
     }
 }
