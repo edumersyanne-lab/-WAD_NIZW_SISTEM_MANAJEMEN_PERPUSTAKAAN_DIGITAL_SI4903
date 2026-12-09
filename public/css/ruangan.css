@@ -1,0 +1,59 @@
+.ruangan-table {
+    overflow-x: auto;
+}
+
+.ruangan-image {
+    width: 170px;
+    height: 100px;
+    display: block;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.ruangan-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.ruangan-actions form {
+    display: inline;
+}
+
+.ruangan-actions .btn-secondary {
+    display: inline-block;
+    padding: 8px 12px;
+    color: var(--primary);
+    background: #fff;
+    border: 1px solid var(--primary);
+    border-radius: 6px;
+}
+
+.ruangan-actions .btn-secondary:hover {
+    background: #f8eeee;
+    text-decoration: none;
+}
+
+.ruangan-form {
+    max-width: 620px;
+    margin-top: 20px;
+}
+
+.ruangan-form .form-group {
+    margin-bottom: 16px;
+}
+
+.ruangan-form input,
+.ruangan-form select {
+    max-width: 100%;
+}
+
+.ruangan-preview {
+    width: 220px;
+    max-width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
