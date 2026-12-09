@@ -4,15 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login | Digital Library</title>
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
-    <style>
-        .login-box { max-width: 380px; margin: 80px auto; padding: 24px; border: 1px solid #ddd; border-radius: 8px; }
-        .login-box label { display: block; margin-top: 12px; }
-        .login-box input[type=email],
-        .login-box input[type=password] { width: 100%; padding: 8px; box-sizing: border-box; }
-        .login-box button { margin-top: 16px; width: 100%; padding: 10px; cursor: pointer; }
-        .error { color: #c0392b; font-size: 14px; margin-top: 4px; }
-    </style>
+    <link rel="stylesheet" href="{{ asset('css/layout.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/auth.css') }}">
 </head>
 <body>
 <div class="login-box">
