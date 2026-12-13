@@ -1,0 +1,50 @@
+.penerbit-table {
+    overflow-x: auto;
+}
+
+.penerbit-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.penerbit-actions form {
+    display: inline;
+}
+
+.penerbit-actions .button-secondary {
+    display: inline-block;
+    padding: 8px 12px;
+    color: var(--primary);
+    background: #fff;
+    border: 1px solid var(--primary);
+    border-radius: 6px;
+}
+
+.penerbit-actions .button-secondary:hover {
+    background: #f8eeee;
+    text-decoration: none;
+}
+
+.penerbit-form {
+    max-width: 620px;
+    margin-top: 20px;
+}
+
+.penerbit-form .form-group {
+    margin-bottom: 16px;
+}
+
+.penerbit-form input,
+.penerbit-form textarea {
+    max-width: 100%;
+}
+
+.penerbit-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd2dc;
+    border-radius: 6px;
+    font: inherit;
+}

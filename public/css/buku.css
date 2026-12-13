@@ -1,0 +1,29 @@
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.search-form input {
+    max-width: 320px;
+}
+
+.detail-buku {
+    padding: 20px;
+    margin: 15px 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.detail-buku h2 {
+    margin-top: 0;
+}
+
+.buku-form {
+    max-width: 620px;
+}
+
+.buku-form .form-group {
+    margin-bottom: 16px;
+}

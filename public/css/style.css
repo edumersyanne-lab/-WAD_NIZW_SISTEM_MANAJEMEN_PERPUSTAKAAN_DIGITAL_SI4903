@@ -1,6 +1,5 @@
-
 /* kalo ini sih buat Kartu Anggota */
-.kartu-anggota {
+/* .kartu-anggota {
     width: 350px;
     max-width: 100%;
     margin: 20px auto;
@@ -18,10 +17,10 @@
 
 .kartu-anggota p {
     margin: 15px 0;
-}
+} */
 
 /* nah kalo ini  Tampilan Cetak Kartu */
-@media print {
+/* @media print {
     body {
         background: white;
     }
@@ -36,10 +35,10 @@
         border: 2px solid #b70000;
         margin: 0;
     }
-}
+} */
 
 /* kalo ini tuh buat Tampilan Umum */
-body {
+/* body {
     font-family: Arial, sans-serif;
     background-color: #f4f6f9;
     margin: 0;
@@ -57,10 +56,10 @@ body {
 
 h1 {
     color: #b70000;
-}
+} */
 
 /* Link dan Tombol */
-a {
+/* a {
     color: #b70000;
     text-decoration: none;
 }
@@ -80,10 +79,10 @@ button {
 
 button:hover {
     background-color: #900000;
-}
+} */
 
 /* ini buattt Tabel Anggota */
-table {
+/* table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
@@ -106,7 +105,7 @@ tr:nth-child(even) {
 }
 
 /* iniasiaisdForm Anggota */
-input,
+/* input,
 select {
     width: 100%;
     max-width: 400px;
@@ -119,10 +118,10 @@ select {
 
 label {
     font-weight: bold;
-}
+} */
 
 /* kalo ini Tampilan HP */
-@media (max-width: 600px) {
+/* @media (max-width: 600px) {
     .content {
         padding: 12px;
         overflow-x: auto;
@@ -132,10 +131,10 @@ label {
     td {
         padding: 8px;
     }
-}
+} */
 
 /* ===== Bagian Katalog & Buku (Shelly) ===== */
-.navbar {
+/* .navbar {
     max-width: 1000px;
     margin: 0 auto;
     padding: 12px 25px;
@@ -227,4 +226,71 @@ label {
 
 table form button {
     padding: 4px 8px;
+} */
+
+/* ===== Bagian Fasilitas & Area ===== */
+.ruangan-table {
+    overflow-x: auto;
+}
+
+.ruangan-table th,
+.ruangan-table td {
+    vertical-align: middle;
+}
+
+.ruangan-image {
+    width: 170px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+}
+
+.ruangan-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.ruangan-actions form {
+    display: inline;
+}
+
+.ruangan-actions .btn-secondary {
+    background-color: #fff;
+    color: #b70000;
+    border: 1px solid #b70000;
+}
+
+.ruangan-actions .btn-secondary:hover {
+    background-color: #f8eeee;
+}
+
+.ruangan-form {
+    max-width: 620px;
+    margin-top: 20px;
+}
+
+.ruangan-form .form-group {
+    margin-bottom: 16px;
+}
+
+.ruangan-form input[type="text"],
+.ruangan-form select,
+.ruangan-form input[type="file"] {
+    max-width: 100%;
+}
+
+.ruangan-preview {
+    width: 220px;
+    max-width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+.ruangan-form input[type="datetime-local"] {
+    max-width: 100%;
 }

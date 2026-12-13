@@ -1,0 +1,58 @@
+.container {
+    background: transparent;
+    border: 0;
+    padding: 0;
+}
+
+.welcome {
+    margin-bottom: 24px;
+}
+
+.welcome h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+}
+
+.welcome p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.card {
+    min-height: 130px;
+    display: block;
+    padding: 22px;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid #e5e7eb;
+    border-top: 4px solid var(--primary);
+    border-radius: 12px;
+    transition: transform .15s, box-shadow .15s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(183, 0, 0, .12);
+    text-decoration: none;
+}
+
+.card h3 {
+    margin: 0 0 8px;
+}
+
+.card p {
+    margin: 0;
+    color: var(--muted);
+}
+
+@media (max-width: 760px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
