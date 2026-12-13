@@ -38,3 +38,7 @@ Route::middleware(['auth', 'role:admin'])->group(function () {
     Route::put('/buku/{buku}', [BukuController::class, 'update'])->whereNumber('buku')->name('buku.update');
     Route::delete('/buku/{buku}', [BukuController::class, 'destroy'])->whereNumber('buku')->name('buku.destroy');
 });
+
+Route::get('/api/anggota', function () {
+    return \App\Models\Anggota::all();
+});
