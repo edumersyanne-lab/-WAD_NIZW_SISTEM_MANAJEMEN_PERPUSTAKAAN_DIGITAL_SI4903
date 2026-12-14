@@ -4,6 +4,12 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\PenerbitController;
 
+Route::get('/api/penerbits', function () {
+    return response()->json(
+        \App\Models\Penerbit::all()
+    );
+});
+
 // Login dan Logout
 Route::middleware('guest')->group(function () {
     Route::get('/login', [AuthController::class, 'showLogin'])
